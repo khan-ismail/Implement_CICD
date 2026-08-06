@@ -1,4 +1,4 @@
-name: Deploy Beautiful Poem Reader on VPS
+name: Deploy Implement CICD
 
 on:
   push:
@@ -43,3 +43,4 @@ jobs:
             git pull origin master
             mvn clean package -DskipTests
             mv ./target/*.jar /home/ismail/jars/Implement_CICD.jar
+            chmod +x /home/ismail/jars/Implement_CICD.jar
